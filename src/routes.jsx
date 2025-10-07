@@ -1,16 +1,17 @@
 import {
-  HomeIcon,
-  UserCircleIcon,
-  TableCellsIcon,
-  InformationCircleIcon,
-  ServerStackIcon,
-  RectangleStackIcon,
+    HomeIcon,
+    UserCircleIcon,
+    TableCellsIcon,
+    InformationCircleIcon,
+    ServerStackIcon,
+    RectangleStackIcon,
+    HomeModernIcon,
 } from "@heroicons/react/24/solid";
-import { Home, Profile, Tables, Notifications } from "@/pages/dashboard";
+import { Home, Notifications, Profile, Projects, Tables } from "@/pages/dashboard";
 import { SignIn, SignUp } from "@/pages/auth";
 
 const icon = {
-  className: "w-5 h-5 text-inherit",
+    className: "w-5 h-5 text-inherit",
 };
 
 export const routes = [
@@ -40,6 +41,12 @@ export const routes = [
         name: "notifications",
         path: "/notifications",
         element: <Notifications />,
+      },
+      {
+        icon: <HomeModernIcon {...icon} />,
+        name: "projects",
+        path: "/projects",
+        element: <Projects />,
       },
     ],
   },
